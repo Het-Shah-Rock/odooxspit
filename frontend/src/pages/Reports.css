@@ -1,0 +1,77 @@
+.reports-container {
+    padding: 0;
+}
+
+.stat-card {
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.stat-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.stat-card .ant-statistic-title {
+    font-size: 14px;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.stat-card .ant-statistic-content {
+    font-size: 28px;
+    font-weight: 600;
+}
+
+.chart-card {
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+}
+
+.chart-card .ant-card-head {
+    border-bottom: 1px solid var(--border-light);
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.chart-card .ant-card-body {
+    padding: var(--spacing-lg);
+}
+
+/* Recharts customization */
+.recharts-wrapper {
+    margin: 0 auto;
+}
+
+.recharts-cartesian-axis-tick-value {
+    font-size: 12px;
+    fill: var(--text-secondary);
+}
+
+.recharts-legend-item-text {
+    font-size: 13px;
+    color: var(--text-primary);
+}
+
+.recharts-tooltip-wrapper {
+    outline: none;
+}
+
+.recharts-default-tooltip {
+    background: white !important;
+    border: 1px solid var(--border-light) !important;
+    border-radius: var(--radius-sm) !important;
+    box-shadow: var(--shadow-md) !important;
+    padding: var(--spacing-sm) !important;
+}
+
+.recharts-tooltip-label {
+    font-weight: 600;
+    margin-bottom: 4px;
+    color: var(--text-primary);
+}
+
+.recharts-tooltip-item {
+    font-size: 13px;
+}

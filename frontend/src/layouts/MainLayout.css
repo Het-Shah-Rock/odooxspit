@@ -1,0 +1,110 @@
+.logo-container {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid var(--border-light);
+    margin-bottom: var(--spacing-md);
+}
+
+.logo-full {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.logo-text {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: -0.5px;
+}
+
+.main-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 var(--spacing-lg);
+    background: var(--bg-primary);
+    box-shadow: var(--shadow-sm);
+    border-bottom: 1px solid var(--border-light);
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.header-trigger {
+    font-size: 18px;
+    cursor: pointer;
+    transition: color var(--transition-fast);
+    color: var(--text-secondary);
+}
+
+.header-trigger:hover {
+    color: var(--primary-color);
+}
+
+.header-search {
+    border-radius: 20px;
+}
+
+.header-search .ant-input {
+    border-radius: 20px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.header-icon {
+    font-size: 18px;
+    cursor: pointer;
+    color: var(--text-secondary);
+    transition: color var(--transition-fast);
+}
+
+.header-icon:hover {
+    color: var(--primary-color);
+}
+
+.header-user {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: var(--radius-md);
+    transition: background-color var(--transition-fast);
+}
+
+.header-user:hover {
+    background-color: var(--gray-100);
+}
+
+.header-username {
+    font-size: 14px;
+    color: var(--text-primary);
+}
+
+.main-content {
+    background: var(--bg-secondary);
+    padding: 0;
+}
+
+.content-wrapper {
+    padding: var(--spacing-lg);
+    min-height: calc(100vh - 64px - 70px);
+}
+
+.main-footer {
+    text-align: center;
+    background: var(--bg-primary);
+    border-top: 1px solid var(--border-light);
+    color: var(--text-secondary);
+    font-size: 13px;
+}
